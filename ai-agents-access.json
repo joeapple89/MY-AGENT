@@ -1,0 +1,14 @@
+{
+  "Name": "AI Agents Access Custom Role",
+  "Description": "Allows full read and write access to Azure AI Foundry agents.",
+  "Actions": [],
+  "DataActions": [
+    "Microsoft.CognitiveServices/accounts/AIServices/agents/read",
+    "Microsoft.CognitiveServices/accounts/AIServices/agents/write"
+  ],
+  "NotActions": [],
+  "NotDataActions": [],
+  "AssignableScopes": [
+    "/subscriptions/f823204f-2afa-439d-aa5b-e34dfcdbaa16/resourceGroups/FTABA-clean/providers/Microsoft.CognitiveServices/accounts/ftaba-resource"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "assignableScopes": [
+    "/subscriptions/f823204f-2afa-439d-aa5b-e34dfcdbaa16/resourceGroups/FTABA-clean/providers/Microsoft.CognitiveServices/accounts/ftaba-resource"
+  ],
+  "createdBy": "3af5b6ed-c0a1-48d0-b669-1c1cf4d558f9",
+  "createdOn": "2025-10-14T11:14:02.786355+00:00",
+  "description": "Allows full read and write access to Azure AI Foundry agents.",
+  "id": "/subscriptions/f823204f-2afa-439d-aa5b-e34dfcdbaa16/providers/Microsoft.Authorization/roleDefinitions/cedcbe82-c104-492c-bb64-aec12db4a4c6",
+  "name": "cedcbe82-c104-492c-bb64-aec12db4a4c6",
+  "permissions": [
+    {
+      "actions": [],
+      "condition": null,
+      "conditionVersion": null,
+      "dataActions": [
+        "Microsoft.CognitiveServices/accounts/AIServices/agents/read",
+        "Microsoft.CognitiveServices/accounts/AIServices/agents/write"
+      ],
+      "notActions": [],
+      "notDataActions": []
+    }
+  ],
+  "roleName": "AI Agents Access Custom Role",
+  "roleType": "CustomRole",
+  "type": "Microsoft.Authorization/roleDefinitions",
+  "updatedBy": "3af5b6ed-c0a1-48d0-b669-1c1cf4d558f9",
+  "updatedOn": "2025-10-14T11:14:02.786355+00:00"
+}
